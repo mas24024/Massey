@@ -1,89 +1,66 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Tyler Massey"
+author: "Tyler Massey"
+
+format:
+  html:
+    self-contained: true
+    toc: false
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Tyler Massey
+Network Operator | Cybersecurity | Data & Web Development
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:mas24024@byui.edu">mas24024@byui.edu</a>
 </div>
 
-
 ## Currently
+Cybersecurity and data science student at BYU–Idaho with professional experience in networking, secure communications, and defense-related manufacturing.
 
-Standing on the shoulders of giants
+## Specializations
+Networking, cybersecurity fundamentals, secure communications, data analysis, web development.
 
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+## Technical Interests
+Network security, cloud infrastructure, data analytics, secure system design.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2024 – Present`  
+**Brigham Young University–Idaho**  
+Bachelor of Science  
+Relevant coursework: Data Science Programming, Web Development, Cybersecurity, Networking
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+## Professional Experience
 
-- Sizar
+`2022 – 2024`  
+**Warehouse Technician — MithixPro, Farmersville, TX**
+- Coordinated production of defense-related equipment, fulfilling 25–50 monthly orders
+- Enforced strict military safety and quality standards
+- Contributed to flawless performance in three consecutive Department of Defense audits
 
-`1667 - death`
-__Trinity College, Cambridge__
+`2018 – 2022`  
+**Network Operator (MOS 0631) — United States Marine Corps**
+- Mentored and supervised 30+ Marines
+- Deployed and maintained secure communications networks
+- Served as site lead for 6+ large-scale training exercises
+- Developed and taught an 8-week networking training program for junior Marines
 
-- Fellow
+## Volunteer Experience
 
+`2020`  
+**Blood Drive Coordinator — USMC Unit, Okinawa**
+- Coordinated logistics with Navy hospital personnel
+- Helped secure 200+ blood donations
 
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+## Certifications
+- CompTIA Security+ (SY0-501)
+- eJPT (eLearnSecurity Junior Penetration Tester)
+- DataCamp SQL Associate
+- Pharmacy Technician Certification Board (PTCB) – Inactive
 
 
-## Occupation
+## Achievements
 
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- **Hackathon Category Winner (1st Place, 2025)**  
+- **Hackathon Category Runner-Up (2nd Place, 2024)**
